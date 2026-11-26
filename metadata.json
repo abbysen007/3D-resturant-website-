@@ -1,0 +1,11 @@
+{
+  "name": "Remix Brew Luxe",
+  "description": "A premium, cinematic, and responsive single-page cafe website template featuring elegant animations, AR integration, and modern glassmorphism.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

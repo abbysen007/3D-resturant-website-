@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAF5EC" />
+    <title>Triveni Coffee Houzz — Coffee, Indian Staples, Shakes &amp; AR Menu</title>
+    <meta
+      name="description"
+      content="Triveni Coffee Houzz at Mitra Super Market, Dr. B.C. Road, beside UCO Bank, Tribeni, Chinsurah, West Bengal 712503 — freshly made Indian staples, shakes, fruit sundaes, and refreshing mocktails with an interactive 3D &amp; AR menu."
+    />
+    <meta property="og:title" content="Triveni Coffee Houzz — Coffee, Indian Staples, Shakes &amp; AR Menu" />
+    <meta
+      property="og:description"
+      content="Where every cup tells a story. Explore freshly made Indian staples, shakes, sundaes, and non-alcoholic cocktails in Tribeni, Chinsurah with interactive 3D &amp; AR previews."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23B5472A'/%3E%3Cpath d='M16 26h24v12a12 12 0 0 1-24 0V26zm24 4h4a5 5 0 0 1 0 10h-4' fill='none' stroke='%23FFF8EE' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M23 19c0-3 3-3 3-6m8 6c0-3 3-3 3-6' fill='none' stroke='%23D9A441' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Fraunces (soft optical display serif) & DM Sans (UI & tabular body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,100,500..600;1,9..144,100,500..600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Leaflet.js CSS & JS for White & Blue Live Maps -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+
+    <!-- Import map so Three.js & GLTFExporter share one module instance -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+        }
+      }
+    </script>
+
+    <!-- LocalBusiness / CafeOrCoffeeShop Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "Triveni Coffee Houzz",
+        "alternateName": "Tribeni Coffee Houzz",
+        "description": "Where every cup tells a story. Specialty coffee, Indian staples, shakes, sundaes, and non-alcoholic mocktails with an interactive 3D and AR menu.",
+        "servesCuisine": ["Indian", "Coffee", "Desserts", "Shakes", "Mocktails"],
+        "priceRange": "₹₹",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Mitra Super Market, Dr. B.C. Road, beside UCO Bank",
+          "addressLocality": "Tribeni, Chinsurah",
+          "addressRegion": "West Bengal",
+          "postalCode": "712503",
+          "addressCountry": "IN"
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-canvas text-ink antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
